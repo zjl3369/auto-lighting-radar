@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-21T08:56:48.794841Z",
+  "generated_at": "2026-11-23T09:58:23.471628Z",
   "window_hours": 720,
-  "total_items": 4,
+  "total_items": 7,
   "items": [
     {
       "story_id": "story_a9803ab2a663",
@@ -56,15 +56,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4689,
-      "importance": 0.4689,
-      "importance_score": 0.4689,
+      "score": 0.4688,
+      "importance": 0.4688,
+      "importance_score": 0.4688,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.0007,
+        "recency": 0.0003,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -78,6 +78,84 @@
         "title": "奥迪A3三厢版2026款外观值得等吗？3个维度说清发光LOGO与像素大灯+FAQ - 手机新浪网",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wNE96OEttQzJ1dlZDbEh6eUZNdDVzY0NmNVV5TU5CNmlNNl9uVnBxblIwLXVqaEpCMWlSUHRndUZHV1NxeWJHOWV6cFpBbi11V0NfUFJsVU11X3FNY2xZ?oc=5",
         "source": "Google News: 智能大灯技术",
+        "source_name": "Industry / News Search"
+      }
+    },
+    {
+      "story_id": "story_f8348574ce65",
+      "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+      "source": "Google News: 主机厂灯光配置",
+      "source_name": "Industry / News Search",
+      "sources": [
+        {
+          "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-11T14:25:00Z"
+        },
+        {
+          "id": "074e084b6a018b3c6929ccea7d2448431a984549",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-11T08:00:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google News: 主机厂灯光配置"
+      ],
+      "items": [
+        {
+          "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-11T14:25:00Z"
+        },
+        {
+          "id": "074e084b6a018b3c6929ccea7d2448431a984549",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-11T08:00:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4676,
+      "importance": 0.4676,
+      "importance_score": 0.4676,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.54,
+        "source_tier": 0.58,
+        "ai_relevance": 0.75,
+        "recency": 0.0167,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-11T08:00:00Z",
+      "latest_at": "2026-11-11T14:25:00Z",
+      "primary_item": {
+        "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
+        "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+        "source": "Google News: 主机厂灯光配置",
         "source_name": "Industry / News Search"
       }
     },
@@ -135,15 +213,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4672,
-      "importance": 0.4672,
-      "importance_score": 0.4672,
+      "score": 0.4659,
+      "importance": 0.4659,
+      "importance_score": 0.4659,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0142,
+        "recency": 0.007,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -214,15 +292,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4671,
-      "importance": 0.4671,
-      "importance_score": 0.4671,
+      "score": 0.4658,
+      "importance": 0.4658,
+      "importance_score": 0.4658,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0138,
+        "recency": 0.0068,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -236,6 +314,162 @@
         "title": "日本车灯巨头小糸制作所拟降本30%，拆解比亚迪、问界车灯寻低价秘诀 - 凤凰网",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbmdEY1IzLXZpNUpldGtjdW1CT0ZnMVZPUzVxSHI2eEhfNkp4OVZjeklfYW5VMzlsb0tJY1JXRTBENUZrRVAzam10R0d2MjhZYUE?oc=5",
         "source": "Google News: 车灯/汽车照明",
+        "source_name": "Industry / News Search"
+      }
+    },
+    {
+      "story_id": "story_93f7ce68fcc4",
+      "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
+      "source": "Google News: 国内车灯供应商",
+      "source_name": "Industry / News Search",
+      "sources": [
+        {
+          "id": "de98b4b197e22547d2d7d506ce3c5fbc036270b9",
+          "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
+          "source": "Google News: 国内车灯供应商",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-02T08:48:15Z"
+        },
+        {
+          "id": "f9fb2c0767a42f8beecd4e5c803dce8bef9221b3",
+          "title": "批量劝退应届生的车灯公司星宇股份2026 年第三季度归母净利润2.62 亿元，同比下降39.62% - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CdWFOdEpXbjMzYUprMk00cUdoemoxNEQ0SGtVX191TWsyOUh0WEg0WE9nTDg3c0w3TGNneGtqNzl1UmJtaXlOSUc1bkVCem9qMnNObzR3?oc=5",
+          "source": "Google News: 国内车灯供应商",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-02T08:00:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google News: 国内车灯供应商"
+      ],
+      "items": [
+        {
+          "id": "de98b4b197e22547d2d7d506ce3c5fbc036270b9",
+          "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
+          "source": "Google News: 国内车灯供应商",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-02T08:48:15Z"
+        },
+        {
+          "id": "f9fb2c0767a42f8beecd4e5c803dce8bef9221b3",
+          "title": "批量劝退应届生的车灯公司星宇股份2026 年第三季度归母净利润2.62 亿元，同比下降39.62% - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CdWFOdEpXbjMzYUprMk00cUdoemoxNEQ0SGtVX191TWsyOUh0WEg0WE9nTDg3c0w3TGNneGtqNzl1UmJtaXlOSUc1bkVCem9qMnNObzR3?oc=5",
+          "source": "Google News: 国内车灯供应商",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-02T08:00:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4647,
+      "importance": 0.4647,
+      "importance_score": 0.4647,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.54,
+        "source_tier": 0.58,
+        "ai_relevance": 0.75,
+        "recency": 0.0007,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-02T08:00:00Z",
+      "latest_at": "2026-11-02T08:48:15Z",
+      "primary_item": {
+        "id": "de98b4b197e22547d2d7d506ce3c5fbc036270b9",
+        "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
+        "source": "Google News: 国内车灯供应商",
+        "source_name": "Industry / News Search"
+      }
+    },
+    {
+      "story_id": "story_8f4a85965fa0",
+      "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+      "source": "Google News: 主机厂灯光配置",
+      "source_name": "Industry / News Search",
+      "sources": [
+        {
+          "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-09T08:00:00Z"
+        },
+        {
+          "id": "9646d2bbe5915740986d81e0fbcffea5e8b0b1af",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TVlnX3J1VC1WcHptMWtfd2JCOE03X29ha0xMN3dobWo5akMxenNZR2pzRWhLQ3hMVlpnTGFwNjV0d21IblRqeDVZWEtEN0FVMnRFWFpkSk9OUkpWbmU0T0pn?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-09T03:52:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google News: 主机厂灯光配置"
+      ],
+      "items": [
+        {
+          "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-09T08:00:00Z"
+        },
+        {
+          "id": "9646d2bbe5915740986d81e0fbcffea5e8b0b1af",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TVlnX3J1VC1WcHptMWtfd2JCOE03X29ha0xMN3dobWo5akMxenNZR2pzRWhLQ3hMVlpnTGFwNjV0d21IblRqeDVZWEtEN0FVMnRFWFpkSk9OUkpWbmU0T0pn?oc=5",
+          "source": "Google News: 主机厂灯光配置",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-09T03:52:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.466,
+      "importance": 0.466,
+      "importance_score": 0.466,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.54,
+        "source_tier": 0.58,
+        "ai_relevance": 0.75,
+        "recency": 0.0076,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-09T03:52:00Z",
+      "latest_at": "2026-11-09T08:00:00Z",
+      "primary_item": {
+        "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
+        "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+        "source": "Google News: 主机厂灯光配置",
         "source_name": "Industry / News Search"
       }
     },
@@ -292,15 +526,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4648,
-      "importance": 0.4648,
-      "importance_score": 0.4648,
+      "score": 0.4647,
+      "importance": 0.4647,
+      "importance_score": 0.4647,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0014,
+        "recency": 0.0007,
         "story_heat": 0.25
       },
       "category": "watch",
