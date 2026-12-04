@@ -1,8 +1,87 @@
 {
-  "generated_at": "2026-12-01T18:15:46.524592Z",
+  "generated_at": "2026-12-04T02:39:14.271215Z",
   "window_hours": 720,
-  "total_items": 6,
+  "total_items": 5,
   "items": [
+    {
+      "story_id": "story_3939fc0d21e4",
+      "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
+      "source": "Google News: 站点限定-LED/产业链",
+      "source_name": "Industry / News Search",
+      "sources": [
+        {
+          "id": "f94c43491733c97d8b5eb3452c134feabd38dbd2",
+          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
+          "source": "Google News: 站点限定-LED/产业链",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-30T07:15:54Z"
+        },
+        {
+          "id": "7dc7f847e26a2e3d1e22f84d3592a9e48bb2fcd7",
+          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NFZkSlQzdDFvOHp3RGJUNTl1eUw5djFUZHM0cHdaOEk0S21oSk1aTld6VUZOMl9kVnNJYVNnZXR1S0xmTkJCQXdnSVdrdDg3Y0E?oc=5",
+          "source": "Google News: 车规LED/显示/光学",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-30T05:48:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google News: 站点限定-LED/产业链",
+        "Google News: 车规LED/显示/光学"
+      ],
+      "items": [
+        {
+          "id": "f94c43491733c97d8b5eb3452c134feabd38dbd2",
+          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
+          "source": "Google News: 站点限定-LED/产业链",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-30T07:15:54Z"
+        },
+        {
+          "id": "7dc7f847e26a2e3d1e22f84d3592a9e48bb2fcd7",
+          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NFZkSlQzdDFvOHp3RGJUNTl1eUw5djFUZHM0cHdaOEk0S21oSk1aTld6VUZOMl9kVnNJYVNnZXR1S0xmTkJCQXdnSVdrdDg3Y0E?oc=5",
+          "source": "Google News: 车规LED/显示/光学",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-30T05:48:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5127,
+      "importance": 0.5127,
+      "importance_score": 0.5127,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.54,
+        "source_tier": 0.58,
+        "ai_relevance": 0.75,
+        "recency": 0.2672,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-30T05:48:02Z",
+      "latest_at": "2026-11-30T07:15:54Z",
+      "primary_item": {
+        "id": "f94c43491733c97d8b5eb3452c134feabd38dbd2",
+        "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
+        "source": "Google News: 站点限定-LED/产业链",
+        "source_name": "Industry / News Search"
+      }
+    },
     {
       "story_id": "story_f8348574ce65",
       "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
@@ -56,15 +135,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4648,
-      "importance": 0.4648,
-      "importance_score": 0.4648,
+      "score": 0.4647,
+      "importance": 0.4647,
+      "importance_score": 0.4647,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0009,
+        "recency": 0.0004,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -135,15 +214,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4647,
-      "importance": 0.4647,
-      "importance_score": 0.4647,
+      "score": 0.4646,
+      "importance": 0.4646,
+      "importance_score": 0.4646,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0004,
+        "recency": 0.0002,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -214,15 +293,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4647,
-      "importance": 0.4647,
-      "importance_score": 0.4647,
+      "score": 0.4646,
+      "importance": 0.4646,
+      "importance_score": 0.4646,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0004,
+        "recency": 0.0002,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -236,84 +315,6 @@
         "title": "这价格咋做到的！日本车灯巨头为降本狂拆比亚迪、问界等中国车 - 手机新浪网",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96aXZBMGdaY2xYV3A4ZGNhZURXa215eklVV2ZqTmZCQXJ1Y2Vlc240a1ZGVG9mXzNWdXRWdkhyaTVFM0lOelh1YnpuM0pSX3VNVmxUN2RiV1F3YjM3S2RKaWYzN05md3c5bjBSSThSc0tYZw?oc=5",
         "source": "Google News: 国际车灯供应商中文",
-        "source_name": "Industry / News Search"
-      }
-    },
-    {
-      "story_id": "story_93f7ce68fcc4",
-      "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
-      "source": "Google News: 国内车灯供应商",
-      "source_name": "Industry / News Search",
-      "sources": [
-        {
-          "id": "de98b4b197e22547d2d7d506ce3c5fbc036270b9",
-          "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:48:15Z"
-        },
-        {
-          "id": "f9fb2c0767a42f8beecd4e5c803dce8bef9221b3",
-          "title": "批量劝退应届生的车灯公司星宇股份2026 年第三季度归母净利润2.62 亿元，同比下降39.62% - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CdWFOdEpXbjMzYUprMk00cUdoemoxNEQ0SGtVX191TWsyOUh0WEg0WE9nTDg3c0w3TGNneGtqNzl1UmJtaXlOSUc1bkVCem9qMnNObzR3?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:00:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Google News: 国内车灯供应商"
-      ],
-      "items": [
-        {
-          "id": "de98b4b197e22547d2d7d506ce3c5fbc036270b9",
-          "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:48:15Z"
-        },
-        {
-          "id": "f9fb2c0767a42f8beecd4e5c803dce8bef9221b3",
-          "title": "批量劝退应届生的车灯公司星宇股份2026 年第三季度归母净利润2.62 亿元，同比下降39.62% - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CdWFOdEpXbjMzYUprMk00cUdoemoxNEQ0SGtVX191TWsyOUh0WEg0WE9nTDg3c0w3TGNneGtqNzl1UmJtaXlOSUc1bkVCem9qMnNObzR3?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:00:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4646,
-      "importance": 0.4646,
-      "importance_score": 0.4646,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.54,
-        "source_tier": 0.58,
-        "ai_relevance": 0.75,
-        "recency": 0.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-02T08:00:00Z",
-      "latest_at": "2026-11-02T08:48:15Z",
-      "primary_item": {
-        "id": "de98b4b197e22547d2d7d506ce3c5fbc036270b9",
-        "title": "批量劝退应届生的车灯公司星宇股份 2026 年第三季度归母净利润 2.62 亿元，同比下降 39.62% - 新浪财经",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZkNNYVpIdE9CdTFQZnZLaGFBQ1FoSFpIUGlKdE1WRDZxTk1OeU16bGVXdVRrbFdVWDlBZ0tVby1yV2p4R2sxeGp5X2dSTXdWdDFxMERrdnNLQ05uRUZwX2FrVy1SUGp5VloxU0tMbjk5cW5vU1dMdV9RazVqemc?oc=5",
-        "source": "Google News: 国内车灯供应商",
         "source_name": "Industry / News Search"
       }
     },
@@ -370,15 +371,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4647,
-      "importance": 0.4647,
-      "importance_score": 0.4647,
+      "score": 0.4646,
+      "importance": 0.4646,
+      "importance_score": 0.4646,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0004,
+        "recency": 0.0002,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -392,84 +393,6 @@
         "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
         "source": "Google News: 主机厂灯光配置",
-        "source_name": "Industry / News Search"
-      }
-    },
-    {
-      "story_id": "story_b87fa0b7699d",
-      "title": "星宇股份第三季度营收净利双降，车灯龙头增长模式承压 - 虎嗅",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-      "source": "Google News: 国内车灯供应商",
-      "source_name": "Industry / News Search",
-      "sources": [
-        {
-          "id": "9664a1fd0b00f21ed450fc5a234488519e6c6466",
-          "title": "星宇股份第三季度营收净利双降，车灯龙头增长模式承压 - 虎嗅",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:47:06Z"
-        },
-        {
-          "id": "7ed2b6741705fc5e6301abb20f40b6177cc96855",
-          "title": "星宇股份第三季度营收净利双降，车灯龙头增长模式承压 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:47:06Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Google News: 国内车灯供应商"
-      ],
-      "items": [
-        {
-          "id": "9664a1fd0b00f21ed450fc5a234488519e6c6466",
-          "title": "星宇股份第三季度营收净利双降，车灯龙头增长模式承压 - 虎嗅",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:47:06Z"
-        },
-        {
-          "id": "7ed2b6741705fc5e6301abb20f40b6177cc96855",
-          "title": "星宇股份第三季度营收净利双降，车灯龙头增长模式承压 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-          "source": "Google News: 国内车灯供应商",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-02T08:47:06Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4646,
-      "importance": 0.4646,
-      "importance_score": 0.4646,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.54,
-        "source_tier": 0.58,
-        "ai_relevance": 0.75,
-        "recency": 0.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-02T08:47:06Z",
-      "latest_at": "2026-11-02T08:47:06Z",
-      "primary_item": {
-        "id": "9664a1fd0b00f21ed450fc5a234488519e6c6466",
-        "title": "星宇股份第三季度营收净利双降，车灯龙头增长模式承压 - 虎嗅",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRT0dEbUNBS1pIQm1lclZLX1Nwendadnc2V0tQMnpNLTBFYXRpTVJ5bUNHRGRfcTZZaTU4ekM3SEV1TVpiQkRWM1VPZUo2VkU0UkpkLQ?oc=5",
-        "source": "Google News: 国内车灯供应商",
         "source_name": "Industry / News Search"
       }
     }
