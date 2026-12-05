@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:39:14.271215Z",
+  "generated_at": "2026-12-05T09:56:06.992669Z",
   "window_hours": 720,
   "total_items": 5,
   "items": [
@@ -57,15 +57,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5127,
-      "importance": 0.5127,
-      "importance_score": 0.5127,
+      "score": 0.4952,
+      "importance": 0.4952,
+      "importance_score": 0.4952,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.2672,
+        "recency": 0.1701,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -83,30 +83,30 @@
       }
     },
     {
-      "story_id": "story_f8348574ce65",
-      "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+      "story_id": "story_8f4a85965fa0",
+      "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
       "source": "Google News: 主机厂灯光配置",
       "source_name": "Industry / News Search",
       "sources": [
         {
-          "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
-          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-11T14:25:00Z"
+          "published_at": "2026-11-09T08:00:00Z"
         },
         {
-          "id": "074e084b6a018b3c6929ccea7d2448431a984549",
-          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "id": "9646d2bbe5915740986d81e0fbcffea5e8b0b1af",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TVlnX3J1VC1WcHptMWtfd2JCOE03X29ha0xMN3dobWo5akMxenNZR2pzRWhLQ3hMVlpnTGFwNjV0d21IblRqeDVZWEtEN0FVMnRFWFpkSk9OUkpWbmU0T0pn?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-11T08:00:00Z"
+          "published_at": "2026-11-09T03:52:00Z"
         }
       ],
       "source_count": 2,
@@ -115,47 +115,47 @@
       ],
       "items": [
         {
-          "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
-          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-11T14:25:00Z"
+          "published_at": "2026-11-09T08:00:00Z"
         },
         {
-          "id": "074e084b6a018b3c6929ccea7d2448431a984549",
-          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+          "id": "9646d2bbe5915740986d81e0fbcffea5e8b0b1af",
+          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TVlnX3J1VC1WcHptMWtfd2JCOE03X29ha0xMN3dobWo5akMxenNZR2pzRWhLQ3hMVlpnTGFwNjV0d21IblRqeDVZWEtEN0FVMnRFWFpkSk9OUkpWbmU0T0pn?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-11T08:00:00Z"
+          "published_at": "2026-11-09T03:52:00Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4647,
-      "importance": 0.4647,
-      "importance_score": 0.4647,
+      "score": 0.4646,
+      "importance": 0.4646,
+      "importance_score": 0.4646,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0004,
+        "recency": 0.0001,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-11T08:00:00Z",
-      "latest_at": "2026-11-11T14:25:00Z",
+      "earliest_at": "2026-11-09T03:52:00Z",
+      "latest_at": "2026-11-09T08:00:00Z",
       "primary_item": {
-        "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
-        "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+        "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
+        "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
         "source": "Google News: 主机厂灯光配置",
         "source_name": "Industry / News Search"
       }
@@ -222,7 +222,7 @@
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0002,
+        "recency": 0.0001,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -301,7 +301,7 @@
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0002,
+        "recency": 0.0001,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -319,30 +319,30 @@
       }
     },
     {
-      "story_id": "story_8f4a85965fa0",
-      "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+      "story_id": "story_f8348574ce65",
+      "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
       "source": "Google News: 主机厂灯光配置",
       "source_name": "Industry / News Search",
       "sources": [
         {
-          "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
-          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+          "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-09T08:00:00Z"
+          "published_at": "2026-11-11T14:25:00Z"
         },
         {
-          "id": "9646d2bbe5915740986d81e0fbcffea5e8b0b1af",
-          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TVlnX3J1VC1WcHptMWtfd2JCOE03X29ha0xMN3dobWo5akMxenNZR2pzRWhLQ3hMVlpnTGFwNjV0d21IblRqeDVZWEtEN0FVMnRFWFpkSk9OUkpWbmU0T0pn?oc=5",
+          "id": "074e084b6a018b3c6929ccea7d2448431a984549",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-09T03:52:00Z"
+          "published_at": "2026-11-11T08:00:00Z"
         }
       ],
       "source_count": 2,
@@ -351,22 +351,22 @@
       ],
       "items": [
         {
-          "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
-          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+          "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-09T08:00:00Z"
+          "published_at": "2026-11-11T14:25:00Z"
         },
         {
-          "id": "9646d2bbe5915740986d81e0fbcffea5e8b0b1af",
-          "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TVlnX3J1VC1WcHptMWtfd2JCOE03X29ha0xMN3dobWo5akMxenNZR2pzRWhLQ3hMVlpnTGFwNjV0d21IblRqeDVZWEtEN0FVMnRFWFpkSk9OUkpWbmU0T0pn?oc=5",
+          "id": "074e084b6a018b3c6929ccea7d2448431a984549",
+          "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
           "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-09T03:52:00Z"
+          "published_at": "2026-11-11T08:00:00Z"
         }
       ],
       "item_count": 2,
@@ -379,19 +379,19 @@
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0002,
+        "recency": 0.0003,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-09T03:52:00Z",
-      "latest_at": "2026-11-09T08:00:00Z",
+      "earliest_at": "2026-11-11T08:00:00Z",
+      "latest_at": "2026-11-11T14:25:00Z",
       "primary_item": {
-        "id": "cd7b87c0ecf38e458036a33851088079d0ca2c1a",
-        "title": "拆解比亚迪和问界后，日本车灯巨头大惊：照这样下去，我们会输 - 新浪财经",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nM1BtVHExNTI4dzQxdUNBZW1EUGVHS2htcTFNNVVKa1FJTXlXOXZyazdNYUpZU0dVNlFod3NRR1dNUFdYQ2RMRnNib2J1TzE5NDRrZS0wbTBkYXpOYWF0Z19zX2NtYW5wcUpMby13?oc=5",
+        "id": "747dee6307b61e68b3ea658ce4c2d88877d349a8",
+        "title": "蔚来投影大灯结合智驾，探照范围特别广｜包括对向车道 - 腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUtsS1NxZGpGcVNDV2hUNDJaRjdhbkh3eVhVNGcyNk9SbGM5YkJGeThCcndScWJxNjJUaUk0bjB2THJHY2VZZjh3b1VTSGthQzRsR2hB?oc=5",
         "source": "Google News: 主机厂灯光配置",
         "source_name": "Industry / News Search"
       }
