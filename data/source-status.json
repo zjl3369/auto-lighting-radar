@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T13:53:25.866516Z",
+  "generated_at": "2026-12-11T17:19:10.780685Z",
   "sites": [
     {
       "site_id": "lighting_official",
       "site_name": "Official / Safety Sources",
       "ok": true,
-      "item_count": 552,
-      "duration_ms": 16074,
+      "item_count": 553,
+      "duration_ms": 14141,
       "error": null
     },
     {
       "site_id": "lighting_search",
       "site_name": "Search / Topic Feeds",
       "ok": true,
-      "item_count": 7,
-      "duration_ms": 246,
+      "item_count": 12,
+      "duration_ms": 276,
       "error": null
     }
   ],
@@ -22,20 +22,20 @@
   "failed_sites": [],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 559,
-  "items_before_topic_filter": 2357,
-  "items_in_24h": 54,
-  "items_in_window": 903,
+  "fetched_raw_items": 565,
+  "items_before_topic_filter": 2405,
+  "items_in_24h": 49,
+  "items_in_window": 923,
   "tier_counts": {
-    "core_count": 58,
-    "adjacent_count": 845,
+    "core_count": 53,
+    "adjacent_count": 870,
     "broad_count": 0,
-    "rejected_count": 1241
+    "rejected_count": 1262
   },
-  "core_count": 58,
-  "adjacent_count": 845,
+  "core_count": 53,
+  "adjacent_count": 870,
   "broad_count": 0,
-  "rejected_count": 1241,
+  "rejected_count": 1262,
   "rss_opml": {
     "enabled": false,
     "path": null,
@@ -70,7 +70,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-09",
+    "generated_date_utc": "2026-12-11",
     "disabled_reason": "no_bearer_token"
   },
   "socialdata": {
@@ -95,7 +95,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": null,
     "last_success_at": null,
-    "generated_date_utc": "2026-12-09",
+    "generated_date_utc": "2026-12-11",
     "disabled_reason": "no_api_key"
   },
   "tikhub": {
@@ -120,7 +120,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": null,
     "last_success_at": null,
-    "generated_date_utc": "2026-12-09",
+    "generated_date_utc": "2026-12-11",
     "disabled_reason": "no_api_key"
   }
 }
