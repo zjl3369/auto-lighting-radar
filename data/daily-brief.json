@@ -1,8 +1,86 @@
 {
-  "generated_at": "2026-12-19T07:10:16.649525Z",
+  "generated_at": "2026-12-21T08:01:43.232606Z",
   "window_hours": 720,
-  "total_items": 2,
+  "total_items": 3,
   "items": [
+    {
+      "story_id": "story_0f9100c9569e",
+      "title": "这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯_新浪新闻 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+      "source": "Google News: 尾灯/贯穿式/OLED",
+      "source_name": "Industry / News Search",
+      "sources": [
+        {
+          "id": "4a3a4a7841695418e62a7fdba37a31834347cb7d",
+          "title": "这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯_新浪新闻 - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+          "source": "Google News: 尾灯/贯穿式/OLED",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-29T08:00:00Z"
+        },
+        {
+          "id": "3a3e3e6772903ac2f98aef9ca83066d6d6ed4919",
+          "title": "新 iX3 没贯穿式尾灯，这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+          "source": "Google News: 尾灯/贯穿式/OLED",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-29T02:17:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google News: 尾灯/贯穿式/OLED"
+      ],
+      "items": [
+        {
+          "id": "4a3a4a7841695418e62a7fdba37a31834347cb7d",
+          "title": "这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯_新浪新闻 - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+          "source": "Google News: 尾灯/贯穿式/OLED",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-29T08:00:00Z"
+        },
+        {
+          "id": "3a3e3e6772903ac2f98aef9ca83066d6d6ed4919",
+          "title": "新 iX3 没贯穿式尾灯，这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+          "source": "Google News: 尾灯/贯穿式/OLED",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-11-29T02:17:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4688,
+      "importance": 0.4688,
+      "importance_score": 0.4688,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5472,
+        "source_tier": 0.58,
+        "ai_relevance": 0.76,
+        "recency": 0.0005,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T02:17:00Z",
+      "latest_at": "2026-11-29T08:00:00Z",
+      "primary_item": {
+        "id": "4a3a4a7841695418e62a7fdba37a31834347cb7d",
+        "title": "这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯_新浪新闻 - 手机新浪网",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
+        "source": "Google News: 尾灯/贯穿式/OLED",
+        "source_name": "Industry / News Search"
+      }
+    },
     {
       "story_id": "story_dfdfe9433a30",
       "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 新浪网",
@@ -64,7 +142,7 @@
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.0002,
+        "recency": 0.0001,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -135,15 +213,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4648,
-      "importance": 0.4648,
-      "importance_score": 0.4648,
+      "score": 0.4647,
+      "importance": 0.4647,
+      "importance_score": 0.4647,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0014,
+        "recency": 0.0007,
         "story_heat": 0.25
       },
       "category": "watch",
