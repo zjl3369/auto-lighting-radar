@@ -1,8 +1,88 @@
 {
-  "generated_at": "2026-12-21T08:01:43.232606Z",
+  "generated_at": "2026-12-23T07:59:59.692937Z",
   "window_hours": 720,
-  "total_items": 3,
+  "total_items": 4,
   "items": [
+    {
+      "story_id": "story_56b8ab1265b9",
+      "title": "一盏车灯2.56万像素，TI英飞凌ams OSRAM英迪芯微抢车灯驱动芯片",
+      "url": "https://news.qq.com/rain/a/20261223A05FBZ00",
+      "primary_url": "https://news.qq.com/rain/a/20261223A05FBZ00",
+      "source": "Bing News: 车灯/汽车照明",
+      "source_name": "Industry / News Search",
+      "sources": [
+        {
+          "id": "aed5716d3f3b15e22c4bb8ea17ccce4ef528dc30",
+          "title": "一盏车灯2.56万像素，TI英飞凌ams OSRAM英迪芯微抢车灯驱动芯片",
+          "url": "https://news.qq.com/rain/a/20261223A05FBZ00",
+          "source": "Bing News: 车灯/汽车照明",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-12-22T10:37:00Z"
+        },
+        {
+          "id": "e256c92562c81f5a8fff5ea0f5f89a4730625fbf",
+          "title": "一盏车灯2.56万像素，TI英飞凌ams OSRAM英迪芯微抢车灯驱动芯片 - OFweek",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xX21kTzlkZkZPWExJM2tuSmFHaERyd2hrLWcwd05ldW11OWlRWjdnekRGNFFzMzdCRG4zdTh1OElGRnhWTk9hSDNzN0lkSERZZVhwMFB5elEtNl9LTVFDMW9DUG5nSnZI?oc=5",
+          "source": "Google News: 站点限定-LED/产业链",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-12-22T05:42:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Bing News: 车灯/汽车照明",
+        "Google News: 站点限定-LED/产业链"
+      ],
+      "items": [
+        {
+          "id": "aed5716d3f3b15e22c4bb8ea17ccce4ef528dc30",
+          "title": "一盏车灯2.56万像素，TI英飞凌ams OSRAM英迪芯微抢车灯驱动芯片",
+          "url": "https://news.qq.com/rain/a/20261223A05FBZ00",
+          "source": "Bing News: 车灯/汽车照明",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-12-22T10:37:00Z"
+        },
+        {
+          "id": "e256c92562c81f5a8fff5ea0f5f89a4730625fbf",
+          "title": "一盏车灯2.56万像素，TI英飞凌ams OSRAM英迪芯微抢车灯驱动芯片 - OFweek",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xX21kTzlkZkZPWExJM2tuSmFHaERyd2hrLWcwd05ldW11OWlRWjdnekRGNFFzMzdCRG4zdTh1OElGRnhWTk9hSDNzN0lkSERZZVhwMFB5elEtNl9LTVFDMW9DUG5nSnZI?oc=5",
+          "source": "Google News: 站点限定-LED/产业链",
+          "source_name": "Industry / News Search",
+          "site_id": "lighting_media",
+          "published_at": "2026-12-22T05:42:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6176,
+      "importance": 0.6176,
+      "importance_score": 0.6176,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.576,
+        "source_tier": 0.58,
+        "ai_relevance": 0.8,
+        "recency": 0.7343,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T05:42:00Z",
+      "latest_at": "2026-12-22T10:37:00Z",
+      "primary_item": {
+        "id": "aed5716d3f3b15e22c4bb8ea17ccce4ef528dc30",
+        "title": "一盏车灯2.56万像素，TI英飞凌ams OSRAM英迪芯微抢车灯驱动芯片",
+        "url": "https://news.qq.com/rain/a/20261223A05FBZ00",
+        "source": "Bing News: 车灯/汽车照明",
+        "source_name": "Industry / News Search"
+      }
+    },
     {
       "story_id": "story_0f9100c9569e",
       "title": "这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯_新浪新闻 - 手机新浪网",
@@ -64,7 +144,7 @@
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.0005,
+        "recency": 0.0002,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -221,7 +301,7 @@
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0007,
+        "recency": 0.0003,
         "story_heat": 0.25
       },
       "category": "watch",
