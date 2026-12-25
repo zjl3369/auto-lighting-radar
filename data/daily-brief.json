@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T07:59:59.692937Z",
+  "generated_at": "2026-12-25T08:17:54.350431Z",
   "window_hours": 720,
-  "total_items": 4,
+  "total_items": 3,
   "items": [
     {
       "story_id": "story_56b8ab1265b9",
@@ -57,15 +57,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6176,
-      "importance": 0.6176,
-      "importance_score": 0.6176,
+      "score": 0.5512,
+      "importance": 0.5512,
+      "importance_score": 0.5512,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.576,
         "source_tier": 0.58,
         "ai_relevance": 0.8,
-        "recency": 0.7343,
+        "recency": 0.3656,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -144,7 +144,7 @@
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.0002,
+        "recency": 0.0001,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -158,84 +158,6 @@
         "title": "这设计反而成了最醒目的辨识度|华晨宝马|iX3|贯穿式尾灯_新浪新闻 - 手机新浪网",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40YkdJM0wzOUgyX1JKQWFOLWVnUkdFRnR0ZThoQ0U0SHNvOERBbi13VnREQ2ZPU2NwMnRYTlkxbWhYaFZRZjVYbXlmWHpnZ0Z5QjB2LXdaaW96MXR6eW9UUG1UQQ?oc=5",
         "source": "Google News: 尾灯/贯穿式/OLED",
-        "source_name": "Industry / News Search"
-      }
-    },
-    {
-      "story_id": "story_dfdfe9433a30",
-      "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-      "source": "Google News: 车型灯组/灯光配置",
-      "source_name": "Industry / News Search",
-      "sources": [
-        {
-          "id": "2814bea134db1ed8c4e26e635271f019b938d969",
-          "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-          "source": "Google News: 车型灯组/灯光配置",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-25T08:00:00Z"
-        },
-        {
-          "id": "a1a7a9a4fc866b6b0825e8e9cb1f2ff4fe3c94b1",
-          "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-          "source": "Google News: 车型灯组/灯光配置",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-25T01:36:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Google News: 车型灯组/灯光配置"
-      ],
-      "items": [
-        {
-          "id": "2814bea134db1ed8c4e26e635271f019b938d969",
-          "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-          "source": "Google News: 车型灯组/灯光配置",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-25T08:00:00Z"
-        },
-        {
-          "id": "a1a7a9a4fc866b6b0825e8e9cb1f2ff4fe3c94b1",
-          "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-          "source": "Google News: 车型灯组/灯光配置",
-          "source_name": "Industry / News Search",
-          "site_id": "lighting_media",
-          "published_at": "2026-11-25T01:36:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4688,
-      "importance": 0.4688,
-      "importance_score": 0.4688,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5472,
-        "source_tier": 0.58,
-        "ai_relevance": 0.76,
-        "recency": 0.0001,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-25T01:36:00Z",
-      "latest_at": "2026-11-25T08:00:00Z",
-      "primary_item": {
-        "id": "2814bea134db1ed8c4e26e635271f019b938d969",
-        "title": "零跑D19 亮相发射场，车尾灯语祝福神舟24 号|零跑D19|神舟二十四号|零跑汽车 - 新浪网",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVGxsWUJZNkwwY1o5a1pLX0JPSlptS0VTVmVEY1h6S3dwNnFRdG1mWV9TYVlTSGJsUmw4aFY0akEzS1FEdnRkUGlJZFhEdHJzekVteHlBdnRMSlh6c2Y1TGpUQQ?oc=5",
-        "source": "Google News: 车型灯组/灯光配置",
         "source_name": "Industry / News Search"
       }
     },
@@ -293,15 +215,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4647,
-      "importance": 0.4647,
-      "importance_score": 0.4647,
+      "score": 0.4646,
+      "importance": 0.4646,
+      "importance_score": 0.4646,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0003,
+        "recency": 0.0002,
         "story_heat": 0.25
       },
       "category": "watch",
