@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:17:54.350431Z",
+  "generated_at": "2026-12-27T07:56:36.268312Z",
   "window_hours": 720,
   "total_items": 3,
   "items": [
@@ -57,15 +57,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5512,
-      "importance": 0.5512,
-      "importance_score": 0.5512,
+      "score": 0.5185,
+      "importance": 0.5185,
+      "importance_score": 0.5185,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.576,
         "source_tier": 0.58,
         "ai_relevance": 0.8,
-        "recency": 0.3656,
+        "recency": 0.1837,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -223,7 +223,7 @@
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0002,
+        "recency": 0.0001,
         "story_heat": 0.25
       },
       "category": "watch",
