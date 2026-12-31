@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:55:17.918257Z",
+  "generated_at": "2026-12-31T08:45:18.372309Z",
   "window_hours": 720,
   "total_items": 3,
   "items": [
@@ -57,15 +57,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5017,
-      "importance": 0.5017,
-      "importance_score": 0.5017,
+      "score": 0.4936,
+      "importance": 0.4936,
+      "importance_score": 0.4936,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.576,
         "source_tier": 0.58,
         "ai_relevance": 0.8,
-        "recency": 0.0906,
+        "recency": 0.0454,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -136,15 +136,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.495,
-      "importance": 0.495,
-      "importance_score": 0.495,
+      "score": 0.4798,
+      "importance": 0.4798,
+      "importance_score": 0.4798,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.1688,
+        "recency": 0.0846,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -162,81 +162,80 @@
       }
     },
     {
-      "story_id": "story_3939fc0d21e4",
-      "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
-      "source": "Google News: 站点限定-LED/产业链",
+      "story_id": "story_ce11e109fbd7",
+      "title": "蔚来投影大灯 精准识别投影跟踪前方电动车 太强了 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+      "source": "Google News: 主机厂灯光配置",
       "source_name": "Industry / News Search",
       "sources": [
         {
-          "id": "f94c43491733c97d8b5eb3452c134feabd38dbd2",
-          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
-          "source": "Google News: 站点限定-LED/产业链",
+          "id": "4b858230c73bbf681e5b732eedffaeea9a942175",
+          "title": "蔚来投影大灯 精准识别投影跟踪前方电动车 太强了 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+          "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-30T07:15:54Z"
+          "published_at": "2026-12-22T10:18:59Z"
         },
         {
-          "id": "7dc7f847e26a2e3d1e22f84d3592a9e48bb2fcd7",
-          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NFZkSlQzdDFvOHp3RGJUNTl1eUw5djFUZHM0cHdaOEk0S21oSk1aTld6VUZOMl9kVnNJYVNnZXR1S0xmTkJCQXdnSVdrdDg3Y0E?oc=5",
-          "source": "Google News: 车规LED/显示/光学",
+          "id": "59e44da191d7aa77392607bccdbd59b9e1aea0c5",
+          "title": "蔚来投影大灯 精准识别投影跟踪前方电动车 太强了 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+          "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-30T05:48:02Z"
+          "published_at": "2026-12-22T10:18:59Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Google News: 站点限定-LED/产业链",
-        "Google News: 车规LED/显示/光学"
+        "Google News: 主机厂灯光配置"
       ],
       "items": [
         {
-          "id": "f94c43491733c97d8b5eb3452c134feabd38dbd2",
-          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
-          "source": "Google News: 站点限定-LED/产业链",
+          "id": "4b858230c73bbf681e5b732eedffaeea9a942175",
+          "title": "蔚来投影大灯 精准识别投影跟踪前方电动车 太强了 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+          "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-30T07:15:54Z"
+          "published_at": "2026-12-22T10:18:59Z"
         },
         {
-          "id": "7dc7f847e26a2e3d1e22f84d3592a9e48bb2fcd7",
-          "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NFZkSlQzdDFvOHp3RGJUNTl1eUw5djFUZHM0cHdaOEk0S21oSk1aTld6VUZOMl9kVnNJYVNnZXR1S0xmTkJCQXdnSVdrdDg3Y0E?oc=5",
-          "source": "Google News: 车规LED/显示/光学",
+          "id": "59e44da191d7aa77392607bccdbd59b9e1aea0c5",
+          "title": "蔚来投影大灯 精准识别投影跟踪前方电动车 太强了 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+          "source": "Google News: 主机厂灯光配置",
           "source_name": "Industry / News Search",
           "site_id": "lighting_media",
-          "published_at": "2026-11-30T05:48:02Z"
+          "published_at": "2026-12-22T10:18:59Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4646,
-      "importance": 0.4646,
-      "importance_score": 0.4646,
+      "score": 0.4727,
+      "importance": 0.4727,
+      "importance_score": 0.4727,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.0,
+        "recency": 0.0452,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-30T05:48:02Z",
-      "latest_at": "2026-11-30T07:15:54Z",
+      "earliest_at": "2026-12-22T10:18:59Z",
+      "latest_at": "2026-12-22T10:18:59Z",
       "primary_item": {
-        "id": "f94c43491733c97d8b5eb3452c134feabd38dbd2",
-        "title": "搭载双1.6万像素Micro LED大灯，宾利首款纯电SUV亮相 - 集邦咨询",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV3JoYzU4c2p3XzVfczA3YWJYZ05EVGdkanZzbUxFOU9mRTZVa3M5S3Z1NlIyX1UtY2g2cWpEUVhUZTdNaHRDeTFoSzVNdGhsMkJCQmhYZGlMZHJDNm5CT1JwLUVob1owRnpDSEFLUWhZRGN2OWFpZHlXSWFOY0E?oc=5",
-        "source": "Google News: 站点限定-LED/产业链",
+        "id": "4b858230c73bbf681e5b732eedffaeea9a942175",
+        "title": "蔚来投影大灯 精准识别投影跟踪前方电动车 太强了 - QQ News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iR0oxVEdYMzJBVGUzYWxLWGxnb0EwejVSME5yTWp2QVczUnVLdG5BQk9CcmlMXzF4bkw5d3dpX0xIdExnWlhKYXVGSXpwQU9IOUx4TnR3?oc=5",
+        "source": "Google News: 主机厂灯光配置",
         "source_name": "Industry / News Search"
       }
     }
